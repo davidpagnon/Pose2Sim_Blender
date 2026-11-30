@@ -184,7 +184,7 @@ If you use Pose2Sim_Blender, please cite [Pagnon et al., 2022b](https://doi.org/
 - [x] Import multiple persons in the same scene
 - [x] Create Example data
 - [x] Convert .vtp files to .stl if .stl not found on disk
-- [x] **Rig from trc markers**
+- [x] Rig from trc markers
 - [x] Install OpenSim (for motion .mot files) with a click within the addon (create a venv with the right Python version [cf CEB](https://drive.google.com/file/d/1x3JfKfUXwi-61AqsbDeMVRS_h66Ap-dW/view), install OpenSim and the other dependencies)
 - [x] Import cameras from .toml calibration file
 - [x] Export cameras to .toml calibration file
@@ -197,15 +197,18 @@ If you use Pose2Sim_Blender, please cite [Pagnon et al., 2022b](https://doi.org/
 - [x] Create video tutorial
 - [x] Switch from Alembic to GLB export
 - [x] Change color of object or collection
+- [x] Import .sto motion and force files
+- [x] Rig OpenSim model
 
 <br>
 
-- [ ] **Rig from OpenSim model and/or .c3d files**
 - [ ] Trace rays from camera to selected image point
-- [ ] Import .sto motion and force files
+- [ ] Retargetting button (to any other human, animal, or creature mesh)
+- [ ] Add IK handles
+- [ ] Create new presentation video
 
 
-## Validation studies
+### Validation studies
 
 Pose2Sim: Validation studies listed [there](https://perfanalytics.github.io/pose2sim/#validation-studies).
 
